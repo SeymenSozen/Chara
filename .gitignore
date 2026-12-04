@@ -1,0 +1,15 @@
+# Ortam ve gizli dosyalar
+.env
+*.crt
+*.key
+auth/
+certs/
+logs/
+
+# Bağımlılıklar
+node_modules/
+
+# Yerel notlar ve sistem dosyaları
+.todo
+.DS_Store
+._* 

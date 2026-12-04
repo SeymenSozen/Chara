@@ -1,0 +1,31 @@
+{
+  "name": "chara",
+  "version": "1.0.0",
+  "description": "Discord bot altyapısı",
+  "keywords": [
+    "Discord.js"
+  ],
+  "homepage": "https://github.com/SeymenSozen/Chara#readme",
+  "bugs": {
+    "url": "https://github.com/SeymenSozen/Chara/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeymenSozen/Chara.git"
+  },
+  "license": "ISC",
+  "author": "SeymenSozen",
+  "type": "module",
+  "main": "Chara.js",
+  "scripts": {
+    "test": "node Chara.js --test"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "fetch-socks": "^1.3.3",
+    "pg": "^8.23.1",
+    "socks-proxy-agent": "^10.1.0"
+  }
+}
